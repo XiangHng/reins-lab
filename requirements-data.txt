@@ -1,0 +1,4 @@
+# Optional upstream R-object conversion only; not needed for offline builds.
+rdata==1.1.0
+pandas>=2.2,<4
+xarray>=2024.1
